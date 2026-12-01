@@ -1,4 +1,4 @@
-# Semana das Certificações Microsoft SQL Server — DP-300 e DP-800
+# Semana-Certificacoes-2026
 ## Black Friday SQL Server Expert 2026
 
 Bem-vindo ao repositório oficial da **Black Friday SQL Server Expert 2026**!
